@@ -1,4 +1,5 @@
-# Smart Parking Lot System — Spring Boot
+🚗 Smart Parking Lot System — Spring Boot
+
 
 A fully-featured Smart Parking Lot backend implementing low-level design principles: automatic spot allocation, concurrent check-in/check-out, real-time availability, and dynamic fee calculation.
 
